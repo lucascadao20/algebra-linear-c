@@ -1,0 +1,7 @@
+# Arquivos compilados e de output
+*.exe
+*.o
+output/
+
+# Configurações do VS Code
+.vscode/
